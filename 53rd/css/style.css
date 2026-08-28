@@ -1,0 +1,530 @@
+/* CSS Reset and Base Styles */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #1d2766;
+}
+
+/* Header Styles */
+.header {
+    width: 100%;
+    background: linear-gradient(135deg, #1b4695 0%, #1b4695 50%, #1967b0 100%);
+    position: relative;
+}
+
+.header-content {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 14px 17px;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-box {
+    width: 48px;
+    height: 48px;
+    border: 2px solid rgba(255, 255, 255, 0.8);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+}
+
+.logo-text {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: -1px;
+}
+
+.brand-name {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.header-gradient {
+    height: 8px;
+    background: linear-gradient(90deg, #00c4cc 0%, #00a0dc 50%, #0077b6 100%);
+}
+
+/* Main Content Area */
+.main-content {
+    flex: 1;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 39px 20px 80px;
+    background-color: #1d2766;
+}
+
+/* Login Card */
+.login-card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 10px 18px;
+    width: 100%;
+    max-width: 25.25rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.login-title {
+    font-size: 32px;
+    font-weight: bold;
+    color: #1a1a1a;
+    margin-bottom: 28px;
+}
+
+/* Form Styles */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-label {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    color: #333333;
+    margin-bottom: 8px;
+}
+
+.form-input {
+    width: 100%;
+    padding: 14px 16px;
+    font-size: 16px;
+    border: 1px solid #000;
+    border-radius: 4px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-input:focus {
+    border-color: #2f67c8;
+    box-shadow: 0 0 0 3px #62c983e8;
+}
+
+.form-input:hover {
+    border-color: #999999;
+}
+
+/* Password Field Container */
+.password-container {
+    position: relative;
+}
+
+.password-toggle {
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #666666;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.password-toggle:hover {
+    color: #2f67c8;
+}
+
+.password-toggle svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* Checkbox Styles */
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 28px;
+    margin-top: 24px;
+}
+
+.checkbox-input {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    accent-color: #2f67c8;
+}
+
+.checkbox-label {
+    font-size: 14px;
+    color: #333333;
+    cursor: pointer;
+    user-select: none;
+}
+
+/* Login Button */
+.login-button {
+    width: 100%;
+    padding: 16px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+    background-color: #2f67c8;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease, box-shadow 0.2s ease;
+}
+
+.login-button:hover {
+    background-color: #62c983;
+    box-shadow: 0 4px 12px rgba(47, 103, 200, 0.35);
+}
+
+.login-button:active {
+    transform: scale(0.98);
+}
+
+.login-button:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(47, 103, 200, 0.4);
+}
+
+/* Links Section */
+.links-section {
+    margin-top: 24px;
+}
+
+.forgot-link {
+    display: inline-block;
+    color: #2f67c8;
+    font-size: 14px;
+    text-decoration: underline;
+    margin-bottom: 12px;
+    transition: color 0.2s ease;
+}
+
+.forgot-link:hover {
+    color: #1e4a8f;
+}
+
+.register-text {
+    font-size: 14px;
+    color: #333333;
+}
+
+.register-link {
+    color: #2f67c8;
+    text-decoration: underline;
+    transition: color 0.2s ease;
+}
+
+.register-link:hover {
+    color: #1e4a8f;
+}
+
+/* Divider */
+.divider {
+    height: 1px;
+    background-color: #e0e0e0;
+    margin: 28px 0;
+}
+
+/* Commercial Banking Section */
+.commercial-section {
+    font-size: 14px;
+    color: #333333;
+}
+
+.commercial-link {
+    color: #2f67c8;
+    text-decoration: underline;
+    transition: color 0.2s ease;
+}
+
+.commercial-link:hover {
+    color: #1e4a8f;
+}
+
+/* Footer Styles */
+.footer {
+    background-color: #f7f7f7;
+    padding: 24px 20px 32px;
+    border-top: 1px solid #e0e0e0;
+}
+
+.footer-content {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.footer-nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.footer-link {
+    color: #2f67c8;
+    font-size: 13px;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-link:hover {
+    color: #1e4a8f;
+    text-decoration: underline;
+}
+
+.footer-divider {
+    color: #999999;
+    font-size: 13px;
+}
+
+.footer-secondary {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.privacy-link {
+    font-size: 13px;
+}
+
+.fdic-badges {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+   /* align-items: flex-start;
+    gap: 20px;*/
+}
+
+.equal-housing {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.equal-housing-icon {
+    color: #333333;
+    margin-bottom: 2px;
+}
+
+.badge-text {
+    font-size: 8px;
+    color: #333333;
+    line-height: 1.2;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.fdic-member {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.member-text {
+    font-size: 10px;
+    color: #333333;
+}
+
+.fdic-text {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333333;
+    letter-spacing: 1px;
+}
+
+.footer-bottom {
+    padding-top: 20px;
+}
+
+.copyright {
+    font-size: 13px;
+    color: #333333;
+    margin-bottom: 16px;
+}
+
+.version {
+    font-size: 12px;
+    color: #666666;
+}
+
+/* Responsive Styles - Mobile First */
+@media (max-width: 600px) {
+    .header-content {
+        padding: 16px 20px;
+    }
+    
+    .logo-box {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .logo-text {
+        font-size: 16px;
+    }
+    
+    .brand-name {
+        font-size: 18px;
+        letter-spacing: 1px;
+    }
+    
+    .main-content {
+        padding: 40px 16px 60px;
+    }
+    
+    .login-card {
+        padding: 32px 24px;
+        width: 90%;
+        max-width: none;
+    }
+    
+    .login-title {
+        font-size: 26px;
+        margin-bottom: 24px;
+    }
+    
+    .form-input {
+        padding: 12px 14px;
+    }
+    
+    .login-button {
+        padding: 14px 20px;
+    }
+    
+    .footer {
+        padding: 20px 16px 28px;
+    }
+    
+    .footer-nav {
+        gap: 6px;
+    }
+    
+    .footer-link {
+        font-size: 12px;
+    }
+    
+    .footer-divider {
+        font-size: 12px;
+    }
+    
+    .footer-secondary {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .fdic-badges {
+        margin-top: 16px;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+    .login-card {
+        max-width: 25.25rem;
+        padding: 36px 40px;
+    }
+}
+
+/* Focus visible for accessibility */
+:focus-visible {
+    outline: 2px solid #2f67c8;
+    outline-offset: 2px;
+}
+
+/* Screen reader only class */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+
+/* Access Denied Modal */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(10, 20, 60, 0.75);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.modal-box {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 40px 48px;
+    max-width: 560px;
+    width: 100%;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+}
+
+.modal-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 28px;
+}
+
+.modal-body p {
+    font-size: 15px;
+    color: #333;
+    margin-bottom: 16px;
+    line-height: 1.6;
+}
+
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 32px;
+}
+
+.modal-btn {
+    background-color: #2f67c8;
+    color: #ffffff;
+    border: none;
+    border-radius: 50px;
+    padding: 14px 36px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.modal-btn:hover {
+    background-color: #1e4a8f;
+}
